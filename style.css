@@ -29,10 +29,12 @@ header{
             font-size: 18px;
             font-weight: 700;
             color: black;
+            padding-left: 60px;
         }
 
         nav{
             display: flex;
+            align-items: center;
             gap: 24px;
 
             a{
@@ -57,6 +59,7 @@ header{
             color: white;
             background-color: #41C3AC;
             box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+            padding-left: 15px;
         }
     }
 
@@ -100,6 +103,7 @@ header{
     border-radius: 30px;
     background-image: url(./images/Oceanside.jpg);
     background-size: cover;
+    background-position: center;
     padding: 38px 69px;
     display: flex;
     flex-direction: column;
@@ -203,6 +207,16 @@ header{
     display: flex;
     flex-direction: column;
     gap: 90px;
+    position: relative;
+
+    .line{
+        width: 266px;
+        height: 14px;
+        border-radius: 0 0 20px 20px;
+        background-color: #41C3AC;
+        position: absolute;
+        left: 501px;
+    }
 
     .title{
         display: flex;
@@ -419,21 +433,84 @@ header{
         flex-direction: column;
         gap: 34px;
 
-        .cards-row-one{
-            height: 374px;
+        .cards{
             display: flex;
-            flex-direction: column;
-            flex-wrap: wrap;
-            gap: 14px;
+            gap: 16px;
 
-            .card_vietnam{
-                width: 280px;
-                height: 180px;
+            .card{
                 border-radius: 20px;
-                position: relative;
-                overflow: hidden;
-                background-image: url(./images/camel.jpg);
                 background-position: center;
+                background-size: cover;
+                padding: 20px;
+                display: flex;
+                align-items: end;
+                color: white;
+                box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+                
+                h3{
+                    font-size: 24px;
+                    font-weight: 600;
+                }
+            }
+
+            .left_cards{
+                display: flex;
+                gap: 14px;
+
+                .first-column{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 14px;
+
+                    .card.vietnam{
+                        width: 280px;
+                        height: 180px;
+                        background-image: url(./images/camel.jpg);
+                    }
+
+                    .card.water{
+                        width: 280px;
+                        height: 180px;
+                        background-image: url(./images/city-of-water.jpg);
+                    }
+                }
+
+                .card.amsterdam{
+                    width: 300px;
+                    height: 374px;
+                    background-image: url(./images/Amsterdam.jpg);
+                }
+            }
+
+            .right_cards{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 14px;
+                width: 420px;
+
+                .card.old_rain{
+                    width: 420px;
+                    height: 180px;
+                    background-image: url(./images/old-rain.jpg);
+                }
+
+                .card.oceana{
+                    width: 164px;
+                    height: 180px;
+                    background-image: url(./images/oceana.jpg);
+                }
+
+                .card.greece{
+                    width: 236px;
+                    height: 180px;
+                    background-image: url(./images/Greece.jpg);
+                }
+            }
+
+            .card.paris{
+                width: 164px;
+                height: 375px;
+                background-image: url(images/Paris.jpg);
             }
         }
     }
@@ -447,18 +524,35 @@ header{
             display: flex;
             gap: 22px;
 
+            .card:first-child{
+                background-image: url(./images/hiking1.jpg);
+            }
+
+            .card:nth-child(2){
+                background-image: url(./images/hiking2.jpg);
+            }
+
+            .card:last-child{
+                background-image: url(./images/hiking3.jpg);
+            }
+
             .card{
                 width: 389px;
                 height: 220px;
                 display: flex;
                 align-items: end;
                 padding: 0 13px 20px 18px;
+                border: 1px solid #C1C1C1;
+                border-radius: 20px;
                 position: relative;
+                background-size: cover;
+                color: white;
+                box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 
                 .award{
                     position: absolute;
-                    top: 15px;
-                    right: 15px;
+                    top: 14px;
+                    right: 12px;
                 }
 
                 .description{
@@ -476,10 +570,199 @@ header{
                         span{
                             font-size: 16px;
                             font-weight: 700;
+
+                            &::before{
+                                content: "₹";
+                            }
                         }
                     }
                 }
             }
+        }
+    }
+
+    .tour_service{
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        .info_and_images{
+            display: flex;
+            gap: 32px;
+
+            .guide_img{
+                width: 330px;
+                height: 443px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            .info{
+                padding: 55px 0 55px 32px;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+                color: #000000;
+
+                .guide{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 6px;
+
+                    span{
+                        font-size: 15px;
+                        font-weight: 600;
+                        color: #41C3AC;
+                    }
+
+                    h3{
+                        font-size: 24px;
+                        font-weight: 600;
+                        letter-spacing: 3%;
+                        font-style: italic;
+                        margin-top: 2px;
+                        width: 231px;
+                    }
+
+                    p{
+                        font-size: 10px;
+                        font-weight: 500;
+                    }
+                }
+
+                .about{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+
+                    h3{
+                        font-size: 20px;
+                        font-weight: 600;
+                        letter-spacing: 3%;
+                    }
+
+                    p{
+                        font-size: 10px;
+                        font-weight: 500;
+                        line-height: 140%;
+                        letter-spacing: 1%;
+                    }
+                }
+                .features{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12.5px;
+                    margin-top: 16px;
+
+                    p{
+                        font-size: 10px;
+                        font-weight: 500;
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                    }
+                }
+            }
+
+            .images{
+                display: flex;
+                gap: 11px;
+                img:last-child{
+                    width: 227px;
+                    height: 443px;
+                    border-radius: 10px;
+                    object-fit: cover;
+                }
+
+                img:nth-child(1){
+                    width: 180px;
+                    height: 443px;
+                    border-radius: 10px;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+}
+
+.live_experience{
+    width: 1280px;
+    height: 360px;
+    background-image: url(./images/LiveExperience.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 64px 227px 84px 226px;
+    color: white;
+
+    div{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 46px;
+        text-align: center;
+
+        h2{
+            font-size: 46px;
+            font-weight: 700;
+        }
+
+        button{
+            width: 197px;
+            height: 54px;
+            border: 3px solid #41C3AC;
+            border-radius: 40px;
+            background-color: rgba(193, 193, 193, 0.4);
+            font-size: 28px;
+            font-weight: 600;
+            color: white;
+            padding: 10px 34px;
+            display: flex;
+            align-items: center;
+        }
+    }
+}
+
+footer{
+    width: 1419px;
+    height: 124px;
+    border: 3px solid #41C3AC;
+    border-radius: 20px;
+    padding: 30px 70px;
+    display: flex;
+    flex-direction: row;
+    gap: 101px;
+    
+    .empire{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        span{
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        p{
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+    }
+
+    .all_icons{
+        display: flex;
+        align-items: center;
+        gap: 250px;
+
+        .icons{
+            display: flex;
+            flex-direction: row;
+            gap: 60px;
+        }
+
+        .conact{
+            display: flex;
+            gap: 40px;
         }
     }
 }
